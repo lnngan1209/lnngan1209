@@ -1,3 +1,3 @@
 <div align="center">
-  <img src="./christmas.svg" width="100%" alt="Merry Christmas - Ngan"/>
+  <img src="./christmas-v2.svg" width="100%" alt="Christmas - Ngan"/>
 </div>
