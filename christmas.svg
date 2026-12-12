@@ -1,0 +1,263 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="240"
+     viewBox="0 0 1000 240">
+
+  <defs>
+    <linearGradient id="neon">
+      <stop offset="0%" stop-color="#00FF66"/>
+      <stop offset="50%" stop-color="#00FFD5"/>
+      <stop offset="100%" stop-color="#00D9FF"/>
+      <animateTransform
+        attributeName="gradientTransform"
+        type="rotate"
+        from="0 .5 .5"
+        to="360 .5 .5"
+        dur="8s"
+        repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#052B28"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <clipPath id="frame">
+      <rect x="10" y="10" width="980"
+            height="220" rx="20"/>
+    </clipPath>
+
+    <g id="snowflake" stroke="#FFFFFF"
+       stroke-width="1.5" stroke-linecap="round">
+      <path d="M-6 0H6 M0 -6V6
+               M-4 -4L4 4 M-4 4L4 -4"/>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect x="10" y="10" width="980" height="220"
+        rx="20" fill="url(#bg)"/>
+
+  <g clip-path="url(#frame)">
+
+    <!-- Falling snow -->
+    <g fill="#FFFFFF">
+      <circle cx="70" r="2" opacity=".8">
+        <animate attributeName="cy" from="-10"
+          to="250" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="150" r="3" opacity=".6">
+        <animate attributeName="cy" from="-10"
+          to="250" dur="7s" begin="-3s"
+          repeatCount="indefinite"/>
+      </circle>
+      <circle cx="310" r="2">
+        <animate attributeName="cy" from="-10"
+          to="250" dur="6s" begin="-2s"
+          repeatCount="indefinite"/>
+      </circle>
+      <circle cx="480" r="3" opacity=".7">
+        <animate attributeName="cy" from="-10"
+          to="250" dur="8s" begin="-4s"
+          repeatCount="indefinite"/>
+      </circle>
+      <circle cx="590" r="2">
+        <animate attributeName="cy" from="-10"
+          to="250" dur="5s" begin="-2s"
+          repeatCount="indefinite"/>
+      </circle>
+      <circle cx="710" r="3" opacity=".6">
+        <animate attributeName="cy" from="-10"
+          to="250" dur="7s" begin="-5s"
+          repeatCount="indefinite"/>
+      </circle>
+      <circle cx="870" r="2">
+        <animate attributeName="cy" from="-10"
+          to="250" dur="6s" begin="-3s"
+          repeatCount="indefinite"/>
+      </circle>
+      <circle cx="950" r="3" opacity=".8">
+        <animate attributeName="cy" from="-10"
+          to="250" dur="8s" begin="-2s"
+          repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Animated snowflakes -->
+    <g transform="translate(220 0)">
+      <use href="#snowflake">
+        <animateTransform attributeName="transform"
+          type="translate" from="0 -10" to="0 250"
+          dur="9s" repeatCount="indefinite"/>
+      </use>
+    </g>
+
+    <g transform="translate(650 0)">
+      <use href="#snowflake">
+        <animateTransform attributeName="transform"
+          type="translate" from="0 -10" to="0 250"
+          dur="7s" begin="-3s"
+          repeatCount="indefinite"/>
+      </use>
+    </g>
+
+    <!-- Introduction -->
+    <text x="55" y="75" fill="#FFFFFF"
+          font-family="monospace"
+          font-size="25">
+      Hi there 👋
+    </text>
+
+    <text x="55" y="125"
+          font-family="Arial, sans-serif"
+          font-size="40" font-weight="bold"
+          fill="#FFFFFF">
+      I'm <tspan fill="#00FFAA">Ngân</tspan>
+    </text>
+
+    <!-- Blinking cursor -->
+    <rect x="260" y="92" width="3" height="38"
+          fill="#00FFAA">
+      <animate attributeName="opacity"
+        values="1;0;1" dur="1s"
+        repeatCount="indefinite"/>
+    </rect>
+
+    <text x="55" y="160" fill="#8B949E"
+          font-family="monospace" font-size="18">
+      &lt;/&gt; Software Developer
+    </text>
+
+    <text x="55" y="190" fill="#FFD580"
+          font-family="monospace" font-size="15">
+      Merry Christmas &amp; Happy Coding!
+    </text>
+
+    <!-- Snow ground -->
+    <path d="M0 220 Q150 195 300 220
+             T600 220 T1000 215 V240 H0Z"
+          fill="#DDF8FF" opacity=".85"/>
+
+    <!-- Christmas tree -->
+    <g transform="translate(810 25)">
+
+      <rect x="-10" y="155" width="20"
+            height="35" rx="3" fill="#795548"/>
+
+      <path d="M0 0 L-45 65 H45Z"
+            fill="#00A86B"/>
+      <path d="M0 35 L-65 115 H65Z"
+            fill="#008F5D"/>
+      <path d="M0 75 L-85 165 H85Z"
+            fill="#006B48"/>
+
+      <!-- Snow on branches -->
+      <path d="M-45 65 Q0 48 45 65
+               M-65 115 Q0 95 65 115
+               M-85 165 Q0 145 85 165"
+            fill="none" stroke="#E5FAFF"
+            stroke-width="5"
+            stroke-linecap="round"/>
+
+      <!-- Star -->
+      <path d="M0 -12 L4 -2 L15 -2
+               L6 5 L9 16 L0 9
+               L-9 16 L-6 5 L-15 -2 L-4 -2Z"
+            fill="#FFD700">
+        <animate attributeName="opacity"
+          values="1;.4;1" dur="1.5s"
+          repeatCount="indefinite"/>
+      </path>
+
+      <!-- Blinking lights -->
+      <circle cx="-18" cy="45" r="5" fill="#FF4444">
+        <animate attributeName="opacity"
+          values="1;.2;1" dur="1.2s"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="25" cy="80" r="5" fill="#00FFFF">
+        <animate attributeName="opacity"
+          values=".2;1;.2" dur="1.5s"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="-38" cy="110" r="5" fill="#FFD700">
+        <animate attributeName="opacity"
+          values="1;.2;1" dur="2s"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="45" cy="135" r="5" fill="#FF5577">
+        <animate attributeName="opacity"
+          values=".2;1;.2" dur="1.8s"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="-12" cy="145" r="5" fill="#00FFFF"/>
+      <circle cx="12" cy="58" r="4" fill="#FFD700"/>
+
+    </g>
+
+    <!-- Christmas gifts -->
+    <g transform="translate(690 185)">
+      <rect width="42" height="35" rx="3"
+            fill="#D93845"/>
+      <path d="M21 0V35 M0 15H42"
+            stroke="#FFD700" stroke-width="6"/>
+    </g>
+
+    <g transform="translate(895 175)">
+      <rect width="48" height="45" rx="3"
+            fill="#008F6B"/>
+      <path d="M24 0V45 M0 18H48"
+            stroke="#FFD700" stroke-width="6"/>
+    </g>
+
+    <!-- Snowman -->
+    <g transform="translate(600 165)">
+      <circle cy="35" r="25" fill="#EAFBFF"/>
+      <circle cy="0" r="19" fill="#FFFFFF"/>
+      <circle cx="-6" cy="-3" r="2.5" fill="#0D1117"/>
+      <circle cx="6" cy="-3" r="2.5" fill="#0D1117"/>
+      <path d="M0 3 L17 7 L0 9Z" fill="#FF8800"/>
+      <rect x="-18" y="15" width="36" height="8"
+            rx="3" fill="#E63946"/>
+      <rect x="8" y="18" width="8" height="23"
+            fill="#E63946"/>
+      <rect x="-15" y="-35" width="30" height="18"
+            rx="3" fill="#17202A"/>
+      <rect x="-23" y="-19" width="46" height="5"
+            rx="2" fill="#17202A"/>
+      <circle cy="30" r="3" fill="#333333"/>
+      <circle cy="43" r="3" fill="#333333"/>
+    </g>
+
+  </g>
+
+  <!-- Neon glowing border -->
+  <rect x="10" y="10" width="980" height="220"
+        rx="20" fill="none"
+        stroke="url(#neon)" stroke-width="6"
+        filter="url(#glow)"/>
+
+  <rect x="10" y="10" width="980" height="220"
+        rx="20" fill="none"
+        stroke="url(#neon)" stroke-width="2.5"/>
+
+  <!-- Moving light around border -->
+  <rect x="10" y="10" width="980" height="220"
+        rx="20" fill="none"
+        stroke="#FFFFFF" stroke-width="3"
+        pathLength="1000"
+        stroke-dasharray="35 965">
+    <animate attributeName="stroke-dashoffset"
+      from="0" to="-1000" dur="6s"
+      repeatCount="indefinite"/>
+  </rect>
+
+</svg>
